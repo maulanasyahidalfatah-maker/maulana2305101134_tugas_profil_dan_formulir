@@ -1,0 +1,137 @@
+/* === STYLE.CSS (Tema Biru Navy & Hijau Segar) === */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body & background */
+body {
+    background: linear-gradient(135deg, #0b1d3a, #1a3a6d);
+    color: #f0f4f8;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.03);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Judul */
+h1, h2, h3 {
+    color: #f0f4f8;
+    margin-bottom: 10px;
+}
+
+/* Profil row */
+.profile-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-row img {
+    width: 180px;
+    height: 180px;
+    border-radius: 12px;
+    border: 4px solid rgba(144,238,144,0.5); /* hijau muda */
+    object-fit: cover;
+}
+
+/* Tombol */
+.btn, button, a.button-link {
+    display: inline-block;
+    background-color: #32cd32; /* hijau cerah */
+    color: #0b1d3a; /* biru navy gelap */
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+.btn:hover, button:hover, a.button-link:hover {
+    background-color: #7cfc00; /* hijau lebih terang */
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    color: #c0cbd6;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.15);
+    text-align: left;
+}
+th {
+    background-color: #32cd32;
+    color: #0b1d3a;
+}
+td {
+    background-color: rgba(255,255,255,0.05);
+}
+
+/* Form */
+form div {
+    margin-bottom: 12px;
+}
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+input[type="text"], input[type="email"], input[type="password"], select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #32cd32;
+    background: #0b1d3a;
+    color: #f0f4f8;
+}
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+input[type="radio"], input[type="checkbox"] {
+    accent-color: #32cd32;
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Iframe video */
+iframe {
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+/* Links */
+a { color: #32cd32; }
+a:hover { text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 640px) {
+    .profile-row { flex-direction: column; align-items: flex-start; }
+    .profile-row img { width: 100%; max-width: 240px; height: auto; }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pendaftaran - Maulana Syahid Al Fatah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Biodata Mahasiswa -->
+    <h1>Informasi Mahasiswa</h1>
+    <table>
+      <tr><th>Nama</th><td>Maulana Syahid Al Fatah</td></tr>
+      <tr><th>NIM</th><td>2305101134</td></tr>
+      <tr><th>Jurusan</th><td>Teknik Informatika</td></tr>
+      <tr><th>Email</th><td>maulanasyahidalfatah@gmail.com</td></tr>
+    </table>
+
+    <!-- Preferensi Mahasiswa -->
+    <h2>Preferensi Mahasiswa</h2>
+    <h3>Mata Kuliah Favorit:</h3>
+    <ol>
+      <li>Pemrograman Web</li>
+      <li>Basis Data</li>
+      <li>Internet of Things</li>
+    </ol>
+    <h3>Hobi:</h3>
+    <ul>
+      <li>Menggambar</li>
+      <li>Bersepeda</li>
+      <li>Menonton Film</li>
+    </ul>
+
+    <hr>
+
+    <!-- Formulir Pendaftaran -->
+    <h1>Formulir Pendaftaran Acara</h1>
+    <form action="#" method="post">
+      <div>
+        <label>Nama Lengkap:</label>
+        <input type="text" name="nama" required>
+      </div>
+      <div>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+      </div>
+      <div>
+        <label>Password:</label>
+        <input type="password" name="password" required>
+      </div>
+      <div>
+        <label>Jenis Kelamin:</label>
+        <div class="radio-group">
+          <input type="radio" id="pria" name="jk" value="Pria"><label for="pria">Pria</label>
+          <input type="radio" id="wanita" name="jk" value="Wanita"><label for="wanita">Wanita</label>
+        </div>
+      </div>
+      <div>
+        <label>Hobi:</label>
+        <div class="checkbox-group">
+          <input type="checkbox" id="coding" name="hobi" value="Coding"><label for="coding">Coding</label>
+          <input type="checkbox" id="gaming" name="hobi" value="Gaming"><label for="gaming">Gaming</label>
+          <input type="checkbox" id="musik" name="hobi" value="Musik"><label for="musik">Musik</label>
+          <input type="checkbox" id="olahraga" name="hobi" value="Olahraga"><label for="olahraga">Olahraga</label>
+        </div>
+      </div>
+      <div>
+        <label>Jurusan:</label>
+        <select name="jurusan">
+          <option value="">--Pilih Jurusan--</option>
+          <option value="teknik_informatika">Teknik Informatika</option>
+          <option value="sistem_informasi">Sistem Informasi</option>
+          <option value="desain_komunikasi_visual">Desain Komunikasi Visual</option>
+        </select>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- Video Web Development -->
+    <h2>Video Tentang Web Development</h2>
+    <iframe src="https://www.youtube.com/embed/gQojMIhELvM" title="YouTube video player" allowfullscreen></iframe>
+    <p><a href="https://youtu.be/gQojMIhELvM" target="_blank">Lihat video di YouTube</a></p>
+
+    <p><a href="/tugas1maulana.html" class="button-link">⬅ Kembali ke Profil</a></p>
+  </div>
+</body>
+</html>
